@@ -1,7 +1,7 @@
 const T = {
   en: {
     navSupport: "Support", navPrivacy: "Privacy",
-    nRus: "Russian Vocabulary", nRed: "Red Quiz", nFor: "Forge of Legends", nMos: "Monastery", nOut: "October",
+    nRus: "Russian Vocabulary", nRed: "Red Quiz", nFor: "Forge of Legends", nMos: "Monastery", nOut: "October", nVir: "Virgin Lands",
     langLabel: "Language", themeLabel: "Switch between light and dark theme",
     footer: "© Sergio Couto", soon: "Coming soon",
     dGal: "Learn Galician vocabulary with flashcards, home-screen widgets, daily reminders and pronunciation.",
@@ -11,6 +11,9 @@ const T = {
     dFor: "A step-by-step character creator for classic fantasy roleplaying games: races, classes, stats and equipment.",
     dSex: "A sexual health quiz with myth-or-fact challenges, a daily test, short learning articles and streaks.",
     dMos: "Manage a medieval abbey: assign each monk's hours, feed them, keep their faith, raise buildings and trade at the market.",
+    dVir: "Run a farm in the Virgin Lands campaign from 1954: found a kolkhoz on the Kazakh steppe or in the Altai and manage it week by week.",
+    pUpdatedV: "Last updated: December 23, 2026.",
+    pV1: "Settings and saved games are stored only on your device. If you export a backup, the file goes where you choose; the app sends nothing by itself.",
     dOut: "A life-sim RPG set in the Russian Revolution: pick a class, live week by week, join a party and bend history.",
     sEyebrow: "Support", sTitle: "How can we help?",
     sLead: "Apps made with care and love. Questions, bugs or ideas are always welcome.",
@@ -48,7 +51,7 @@ const T = {
   },
   gl: {
     navSupport: "Soporte", navPrivacy: "Privacidade",
-    nRus: "Vocabulario Ruso", nRed: "Test Vermello", nFor: "Forxa de Lendas", nMos: "Mosteiro", nOut: "Outubro",
+    nRus: "Vocabulario Ruso", nRed: "Test Vermello", nFor: "Forxa de Lendas", nMos: "Mosteiro", nOut: "Outubro", nVir: "Terras Virxes",
     langLabel: "Idioma", themeLabel: "Cambiar entre tema claro e escuro",
     footer: "© Sergio Couto", soon: "Próximamente",
     dGal: "Aprende vocabulario galego con tarxetas, widgets na pantalla de inicio, recordatorios diarios e pronuncia.",
@@ -58,6 +61,9 @@ const T = {
     dFor: "Un creador de personaxes paso a paso para xogos de rol de fantasía clásicos: razas, clases, atributos e equipo.",
     dSex: "Un test de saúde sexual con retos de mito ou realidade, un test diario, artigos de aprendizaxe breves e rachas.",
     dMos: "Xestiona un mosteiro medieval: asigna as horas de cada monxe, aliméntaos, coida a súa fe, levanta edificios e comercia no mercado.",
+    dVir: "Dirixe unha granxa na campaña das Terras Virxes desde 1954: funda un koljós na estepa kazaka ou no Altai e xestiónao semana a semana.",
+    pUpdatedV: "Última actualización: 23 de decembro de 2026.",
+    pV1: "Os axustes e as partidas gardadas consérvanse unicamente no dispositivo. Se exportas unha copia de seguridade, o ficheiro vai onde ti elixas; a aplicación non envía nada por si mesma.",
     dOut: "Un RPG de vida ambientado na Revolución Rusa: elixe unha clase, vive semana a semana, únete a un partido e dobra a historia.",
     sEyebrow: "Soporte", sTitle: "Como podemos axudarte?",
     sLead: "Apps feitas con coidado e cariño. Dúbidas, erros ou ideas son sempre benvidas.",

@@ -37,7 +37,7 @@ const T = {
     pKSh1: "When you share a word card, a Wordle result or a suggested word, the app only prepares the text or image and hands it to the sharing menu of your device. What is sent, and to whom, is decided by you and the app you choose; Koruño sends nothing by itself and has no server.",
     pUpdated: "Last updated: October 30, 2026.",
     pRqA1: "This app requires no sign-up and works without an internet connection. Apart from the optional Challenge mode described below, it does not collect, store or share any personal data.",
-    pUpdatedR: "Last updated: December 31, 2026.",
+    pUpdatedR: "Last updated: January 1, 2027.",
     pP1: "These apps do not collect, store or share any personal data. They require no sign-up and work without an internet connection, with the single exception of Red Quiz's optional Challenge mode (see below).",
     pP2: "Progress, favorites and settings are stored only on your device and are deleted when you uninstall the app. Notifications are local and generated on the device itself.",
     pP3: "The apps contain no advertising and no third-party analytics or tracking tools.",
@@ -50,7 +50,7 @@ const T = {
     pRqL2: "The questions of the match and which ones you got wrong",
     pRqL3: "Your score and time",
     pRq3: "This data is filed under a randomly generated 6-character challenge code and is not linked to any account, advertising identifier or personal profile. As with any online service, Google processes technical data such as your IP address to provide the connection.",
-    pRq4: "The app deletes a challenge from the database when it is cancelled or once the match is over. If the app is closed or loses its connection before that, the challenge data may remain in the database. You can ask for it to be deleted by writing to the address below, quoting the challenge code.",
+    pRq4: "The app deletes a challenge from the database when it is cancelled or once the match is over. If the app is closed or loses its connection before that, the challenge data may remain in the database. Challenges left abandoned in this way are deleted automatically after a few hours. If you want to check that none of your data remains, write to the address below, quoting the challenge code.",
     pRq5: "Challenge mode is entirely optional. If you do not use it, none of the data above is sent.",
     pContactTitle: "Contact"
   },
@@ -92,7 +92,7 @@ const T = {
     pKSh1: "Cando compartes unha tarxeta de palabra, un resultado de Wordle ou unha palabra que propós, a aplicación só prepara o texto ou a imaxe e entrégaa ao menú de compartir do dispositivo. O que se envía, e a quen, decídelo ti e a aplicación que elixas; Koruño non envía nada por si mesma e non ten servidor.",
     pUpdated: "Última actualización: 30 de outubro de 2026.",
     pRqA1: "Esta aplicación non require rexistro e funciona sen conexión a internet. Á parte do modo opcional de desafío que se describe abaixo, non recolle, non almacena e non comparte ningún dato persoal.",
-    pUpdatedR: "Última actualización: 31 de decembro de 2026.",
+    pUpdatedR: "Última actualización: 1 de xaneiro de 2027.",
     pP1: "Estas aplicacións non recollen, almacenan nin comparten ningún dato persoal. Non requiren rexistro e funcionan sen conexión a internet, coa única excepción do modo opcional de desafío de Test Vermello (ver máis abaixo).",
     pP2: "O progreso, os favoritos e os axustes gárdanse unicamente no dispositivo e bórranse ao desinstalar a aplicación. As notificacións son locais e xéranse no propio dispositivo.",
     pP3: "As aplicacións non conteñen publicidade nin ferramentas de análise ou seguimento de terceiros.",
@@ -105,7 +105,7 @@ const T = {
     pRqL2: "As preguntas da partida e cales fallaches",
     pRqL3: "A túa puntuación e o teu tempo",
     pRq3: "Estes datos gárdanse baixo un código de desafío de 6 caracteres xerado ao chou e non se vinculan a ningunha conta, identificador publicitario nin perfil persoal. Como en calquera servizo en liña, Google trata datos técnicos como o teu enderezo IP para prestar a conexión.",
-    pRq4: "A aplicación borra o desafío da base de datos cando se cancela ou unha vez rematada a partida. Se a aplicación se pecha ou perde a conexión antes, os datos do desafío poden quedar na base de datos. Podes pedir que se borren escribindo ao enderezo de abaixo e indicando o código do desafío.",
+    pRq4: "A aplicación borra o desafío da base de datos cando se cancela ou unha vez rematada a partida. Se a aplicación se pecha ou perde a conexión antes, os datos do desafío poden quedar na base de datos. Os desafíos que queden abandonados deste xeito bórranse automaticamente ás poucas horas. Se queres comprobar que non quedan datos teus, escribe ao enderezo de abaixo indicando o código do desafío.",
     pRq5: "O modo desafío é totalmente opcional. Se non o usas, non se envía ningún dos datos anteriores.",
     pContactTitle: "Contacto"
   }
